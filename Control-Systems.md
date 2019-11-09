@@ -3,6 +3,28 @@
 * Develop core 'autopilot' for the pod.
 * Use [communication's](https://github.com/UTHT/pod1-software-core/wiki/Communication-Systems) API to use sensor data to intelligently control brakes, motors, etc.
 
+## Table of Contents
+* [Super High Level Plan](#Super-High-Level-Plan)
+* [Physical Architecture](#Physical-Architecture)
+
+## Physical Architecture
+Our goals are to develop a **highly distributed**, **highly fault tolerant**, **robust** system. As part of this, we're using multiple different types of computer boards.
+
+### ODroid Linux Board
+* The master computer
+* Provides commands to other boards
+* Handles things like network requests, system health monitoring, data logging
+* Can handle both C++ and Python and supports running multiple parallel processes
+* Slower to boot up, cannot run "failure critical" systems needed to control the pod in an emergency
+
+### Arduino Due(s)
+* Multiple boards distributed through system
+* Generally receive commands and data from the communication network and either
+  * Directly control hardware
+  * Process data to emit new data.
+* Only programmed in C++, one thread, one process.
+* More low level, but super lightweight, can reboot basically instantly.
+
 ## Super High Level Plan
 At a high level, we'll be building logic that lets the pod cycle between these states. This should (for now) give it everything it needs to handle startup, accelerating, maintaining state, and braking on a straight sprint.
 
