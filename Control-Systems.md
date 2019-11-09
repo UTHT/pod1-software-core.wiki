@@ -2,6 +2,7 @@
 ## Basic Responsibilities
 * Develop core 'autopilot' for the pod.
 * Use [communication's](https://github.com/UTHT/pod1-software-core/wiki/Communication-Systems) API to use sensor data to intelligently control brakes, motors, etc.
+* Make Elon proud.
 
 ## Table of Contents
 * [Super High Level Plan](#Super-High-Level-Plan)
