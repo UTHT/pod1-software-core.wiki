@@ -18,16 +18,37 @@ int main(){
 #### Naming Conventions
 - Class Names
   - UpperCamelCase
-  ```C++
-  class ThisIsAnExample
-  ```
+```C++
+class ThisIsAnExample
+```
+- File Names
+  - Files for Class definitions
+    - UpperCamelCase for class name
+```console
+ThisIsAnExample.hpp
+ThisIsAnExample.cpp
+```
+  - Else
+    - lowercase underscore spaced
+```Console
+this_is_another_example.hpp
+this_is_another_example.cpp
+```
 - Functions
+  - Lowercase underscore spaced
+```C++
+void this_is_an_example(){}
+```
 - Global Variables
+  - All caps underscore spaced
+```C++
+#define THIS_IS_AN_EXAMPLE
+```
 - Variables
   - lowercase underscore seperated
-  ```C++
-  int this_is_an_example;
-  ```
+```C++
+int this_is_an_example
+```
 
 ## Python Style Guide
 ### Table of Contents
