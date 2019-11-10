@@ -8,7 +8,7 @@ A list and description of our channels are yet to be decided.
 
 # System Health - Health Monitor
 
-The System Health Monitor, works collaboratively with the Network and Channel monitors to ensure that all data being obtained from sensors is error-free. Errors are being accounted for in the actual data itself and the frequency of data being transmitted. 
+The System Health Monitor, works collaboratively with the Network and Channel monitors to ensure that all data being obtained from sensors is error-free. Errors are being accounted for in the actual data itself and the frequency of data being transmitted.
 
 We have established a list of maximum and minimum values for each channel, which describe the acceptal range the data can lie in. Every time data is received from a sensor, it is compared against this range. Based on priority of the channel, appropriate action is taken (E-Stop, restart sensor, etc.)
 
@@ -16,4 +16,4 @@ For our system, it is also integral for data to be transmitted at a fast-rate. T
 
 # Physical Communication
 
-Ethernet is currently used for physical transmission of data between the Arduinos and the Odroid. 
+Ethernet is currently used for physical transmission of data between the Arduinos and the Odroid.
