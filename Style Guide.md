@@ -4,6 +4,21 @@
 ### Table of Contents
 *Follow the following guide, and for extra information not found in this readme, refer to the*[Google Style Guide](https://google.github.io/styleguide/cppguide.html)
 
+#### #include Hierarchy
+- Standard libraries always on top
+- Local includes below
+
+- Space each set of includes by an empty line
+- Order by longest include on top
+- example
+```C++
+#include <iostream>
+#include <string>
+
+#include "ChannelMonitor.hpp"
+#include "Chanel.hpp"
+```
+
 #### Tab/Spacing
 2 character-long spacing (Indent 2 spaces at a time). No tabbing, make sure your IDE or text-editor or ... is set to emit spaces when you tab.
 *example*
@@ -55,6 +70,25 @@ int this_is_an_example
 
 ### Table of Contents
 *Follow the following guide, and for extra information not found in this readme, refer to the*[Google Style Guide](http://google.github.io/styleguide/pyguide.html)
+
+#### import Hierarchy
+- Standard libraries always on top
+- `from` includes above `imports`
+- Local includes below
+
+- Space each set of includes by an empty line
+- Order by longest include on top
+- example
+```Python
+from pathlib import Path
+from example import A
+
+import opencv
+import pyqt
+
+import local.local.local
+import other.local
+```
 
 #### Tab/Spacing
 4 character space tabbing, as required by Python (duh)
