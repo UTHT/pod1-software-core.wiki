@@ -66,6 +66,11 @@ void this_is_an_example(){}
 int this_is_an_example
 ```
 
+#### General Notes
+- Do not `use` namspaces, explicitly declare them inline
+  - DON'T `using namespace std;`
+  - DO `std::cout << "Hello" << std::endl;`
+
 ## Python Style Guide
 
 ### Table of Contents
